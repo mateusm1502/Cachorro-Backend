@@ -1,0 +1,24 @@
+{
+  "name": "cachorro-backend",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/mateusm1502/Cachorro-Backend#readme",
+  "bugs": {
+    "url": "https://github.com/mateusm1502/Cachorro-Backend/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mateusm1502/Cachorro-Backend.git"
+  },
+  "license": "ISC",
+  "author": "mateus",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
